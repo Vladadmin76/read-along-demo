@@ -1,0 +1,477 @@
+{
+ "1": {
+  "name": "head",
+  "file": "canon/01_head.png",
+  "bbox": [
+   996,
+   107,
+   1178,
+   233
+  ],
+  "pivot": [
+   7.0,
+   83.0
+  ],
+  "tip": [
+   179.0,
+   98.0
+  ],
+  "far": false
+ },
+ "2": {
+  "name": "neck",
+  "file": "canon/02_neck.png",
+  "bbox": [
+   886,
+   172,
+   1009,
+   278
+  ],
+  "pivot": [
+   9.0,
+   93.0
+  ],
+  "tip": [
+   104.0,
+   13.0
+  ],
+  "far": false
+ },
+ "3": {
+  "name": "scapula",
+  "file": "canon/03_scapula.png",
+  "bbox": [
+   761,
+   206,
+   905,
+   339
+  ],
+  "pivot": [
+   124.0,
+   119.0
+  ],
+  "tip": [
+   49.0,
+   22.0
+  ],
+  "far": false
+ },
+ "4": {
+  "name": "ribcage",
+  "file": "canon/04_ribcage.png",
+  "bbox": [
+   564,
+   215,
+   869,
+   418
+  ],
+  "pivot": [
+   226.0,
+   17.0
+  ],
+  "tip": [
+   136.0,
+   185.0
+  ],
+  "far": false
+ },
+ "5": {
+  "name": "spine_front",
+  "file": "canon/05_spine_front.png",
+  "bbox": [
+   585,
+   187,
+   904,
+   258
+  ],
+  "pivot": [
+   300.0,
+   58.0
+  ],
+  "tip": [
+   15.0,
+   23.0
+  ],
+  "far": false
+ },
+ "6": {
+  "name": "spine_mid",
+  "file": "canon/06_spine_mid.png",
+  "bbox": [
+   473,
+   180,
+   607,
+   224
+  ],
+  "pivot": [
+   127.0,
+   30.0
+  ],
+  "tip": [
+   7.0,
+   12.0
+  ],
+  "far": false
+ },
+ "7": {
+  "name": "spine_rear",
+  "file": "canon/07_spine_rear.png",
+  "bbox": [
+   343,
+   180,
+   498,
+   236
+  ],
+  "pivot": [
+   137.0,
+   12.0
+  ],
+  "tip": [
+   22.0,
+   25.0
+  ],
+  "far": false
+ },
+ "8": {
+  "name": "pelvis",
+  "file": "canon/08_pelvis.png",
+  "bbox": [
+   289,
+   198,
+   410,
+   309
+  ],
+  "pivot": [
+   46.0,
+   64.0
+  ],
+  "tip": [
+   71.0,
+   7.0
+  ],
+  "far": false
+ },
+ "9": {
+  "name": "tail_1",
+  "file": "canon/09_tail_1.png",
+  "bbox": [
+   241,
+   230,
+   304,
+   261
+  ],
+  "pivot": [
+   89.0,
+   2.0
+  ],
+  "tip": [
+   9.0,
+   25.0
+  ],
+  "far": false
+ },
+ "10": {
+  "name": "tail_2",
+  "file": "canon/10_tail_2.png",
+  "bbox": [
+   208,
+   247,
+   258,
+   305
+  ],
+  "pivot": [
+   42.0,
+   8.0
+  ],
+  "tip": [
+   7.0,
+   48.0
+  ],
+  "far": false
+ },
+ "11": {
+  "name": "tail_3",
+  "file": "canon/11_tail_3.png",
+  "bbox": [
+   202,
+   288,
+   226,
+   368
+  ],
+  "pivot": [
+   13.0,
+   7.0
+  ],
+  "tip": [
+   5.0,
+   72.0
+  ],
+  "far": false
+ },
+ "12": {
+  "name": "tail_4",
+  "file": "canon/12_tail_4.png",
+  "bbox": [
+   202,
+   353,
+   224,
+   439
+  ],
+  "pivot": [
+   5.0,
+   7.0
+  ],
+  "tip": [
+   18.0,
+   77.0
+  ],
+  "far": false
+ },
+ "13": {
+  "name": "tail_5",
+  "file": "canon/13_tail_5.png",
+  "bbox": [
+   211,
+   424,
+   247,
+   532
+  ],
+  "pivot": [
+   9.0,
+   6.0
+  ],
+  "tip": [
+   24.0,
+   96.0
+  ],
+  "far": false
+ },
+ "14": {
+  "name": "hind_near_femur",
+  "file": "canon/14_hind_near_femur.png",
+  "bbox": [
+   359,
+   281,
+   530,
+   373
+  ],
+  "pivot": [
+   6.0,
+   1.0
+  ],
+  "tip": [
+   156.0,
+   74.0
+  ],
+  "far": false
+ },
+ "15": {
+  "name": "hind_near_tibia",
+  "file": "canon/15_hind_near_tibia.png",
+  "bbox": [
+   427,
+   351,
+   530,
+   560
+  ],
+  "pivot": [
+   88.0,
+   9.0
+  ],
+  "tip": [
+   3.0,
+   199.0
+  ],
+  "far": false
+ },
+ "16": {
+  "name": "hind_near_foot",
+  "file": "canon/16_hind_near_foot.png",
+  "bbox": [
+   410,
+   534,
+   573,
+   655
+  ],
+  "pivot": [
+   20.0,
+   21.0
+  ],
+  "tip": [
+   150.0,
+   108.0
+  ],
+  "far": false
+ },
+ "17": {
+  "name": "hind_far_femur",
+  "file": "canon/17_hind_far_femur.png",
+  "bbox": [
+   290,
+   274,
+   381,
+   479
+  ],
+  "pivot": [
+   30.0,
+   16.0
+  ],
+  "tip": [
+   60.0,
+   194.0
+  ],
+  "far": true
+ },
+ "18": {
+  "name": "hind_far_tibia",
+  "file": "canon/18_hind_far_tibia.png",
+  "bbox": [
+   163,
+   456,
+   369,
+   578
+  ],
+  "pivot": [
+   187.0,
+   14.0
+  ],
+  "tip": [
+   7.0,
+   114.0
+  ],
+  "far": true
+ },
+ "19": {
+  "name": "hind_far_foot",
+  "file": "canon/19_hind_far_foot.png",
+  "bbox": [
+   153,
+   559,
+   230,
+   702
+  ],
+  "pivot": [
+   17.0,
+   11.0
+  ],
+  "tip": [
+   67.0,
+   131.0
+  ],
+  "far": true
+ },
+ "20": {
+  "name": "front_near_humerus",
+  "file": "canon/20_front_near_humerus.png",
+  "bbox": [
+   784,
+   304,
+   918,
+   514
+  ],
+  "pivot": [
+   111.0,
+   26.0
+  ],
+  "tip": [
+   31.0,
+   188.0
+  ],
+  "far": false
+ },
+ "21": {
+  "name": "front_near_radius",
+  "file": "canon/21_front_near_radius.png",
+  "bbox": [
+   788,
+   487,
+   925,
+   663
+  ],
+  "pivot": [
+   27.0,
+   8.0
+  ],
+  "tip": [
+   127.0,
+   168.0
+  ],
+  "far": false
+ },
+ "22": {
+  "name": "front_near_paw",
+  "file": "canon/22_front_near_paw.png",
+  "bbox": [
+   885,
+   626,
+   1030,
+   704
+  ],
+  "pivot": [
+   30.0,
+   29.0
+  ],
+  "tip": [
+   135.0,
+   66.0
+  ],
+  "far": false
+ },
+ "23": {
+  "name": "front_far_humerus",
+  "file": "canon/23_front_far_humerus.png",
+  "bbox": [
+   708,
+   308,
+   899,
+   437
+  ],
+  "pivot": [
+   172.0,
+   24.0
+  ],
+  "tip": [
+   30.0,
+   112.0
+  ],
+  "far": true
+ },
+ "24": {
+  "name": "front_far_radius",
+  "file": "canon/24_front_far_radius.png",
+  "bbox": [
+   717,
+   410,
+   760,
+   593
+  ],
+  "pivot": [
+   18.0,
+   8.0
+  ],
+  "tip": [
+   33.0,
+   175.0
+  ],
+  "far": true
+ },
+ "25": {
+  "name": "front_far_paw",
+  "file": "canon/25_front_far_paw.png",
+  "bbox": [
+   731,
+   568,
+   790,
+   666
+  ],
+  "pivot": [
+   19.0,
+   17.0
+  ],
+  "tip": [
+   49.0,
+   87.0
+  ],
+  "far": true
+ }
+}
