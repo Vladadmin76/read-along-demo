@@ -33,8 +33,9 @@ def spring(bmax,w=2*math.pi*3.5,z=0.4,lim=None):
     return ser
 SER={'hind':spring(math.radians(55),lim=math.radians(62)),'front':spring(math.radians(45),lim=math.radians(52)),'tube':spring(math.radians(62),lim=math.radians(70))}
 LOG=[]
+LOG_R=[]
 TUBE={'FR'}
-PAWR=17.0
+PAWR=13.5
 def render(f,spine=True):
     t=(f%N)/N; k=1.0 if spine else 0.0
     bob=5*math.sin(2*math.pi*2*t+0.6)
@@ -74,6 +75,7 @@ def render(f,spine=True):
             sv=(u-BETA)/(1-BETA); we=stance_w(1.0,bat(BETA)); ws=stance_w(0.0,bat(0.0))
             Wp=we+(ws-we)*sv+np.array([0,-lift*math.sin(math.pi*sv)**0.8])
         K,kd=ik(H0,Wp,l1,l2,bend); thf=ang(Wp-K); phi=thf-bat(u)
+        reach_err=float(np.linalg.norm((K+l2*np.array([math.cos(thf),math.sin(thf)]))-Wp)); LOG_R.append((f,u,reach_err,float(np.linalg.norm(Wp-H0)),l1+l2))
         el=math.degrees(abs(((ang(H0-K)-ang(Wp-K))+math.pi)%(2*math.pi)-math.pi))
         LOG.append((f,el,math.degrees(bat(u)),math.degrees(phi-thf)))
         place(fe,H0,kd,cv); place(ti,K,thf,cv); place(fo,Wp,phi,cv)
@@ -125,6 +127,7 @@ if __name__=='__main__':
         im=Image.open(f'walk5/w{f:03d}.png').resize((416,235)); ImageDraw.Draw(im).text((6,6),f'frame {f}',fill=(255,255,0)); sh.paste(im,((kk%4)*416,(kk//4)*235))
     sh.save('walk5_sheet.png'); print('done')
     L2=[r for r in LOG if r[0]<40]
+    st=[r for r in LOG_R if r[0]<40 and r[1]<BETA]; print('stance reach: max dist shoulder-wrist %.0f of leg length %.0f; wrist-to-target error max %.1f px'%(max(r[3] for r in st),st[0][4],max(r[2] for r in st)))
     print('elbow interior angle deg: min %.1f max %.1f'%(min(r[1] for r in L2),max(r[1] for r in L2)))
     print('wrist bend deg: min %.1f max %.1f'%(min(r[2] for r in L2),max(r[2] for r in L2)))
     print('paw rotation vs forearm (should be -bend): min %.1f max %.1f'%(min(r[3] for r in L2),max(r[3] for r in L2)))

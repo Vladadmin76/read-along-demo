@@ -31,10 +31,12 @@ def put(n,nm,im,pv,tp,abs_pivot):
     rig[str(n)]={'name':nm,'file':fn,'bbox':[round(v,1) for v in bb],'pivot':[round(pv[0],1),round(pv[1],1)],'tip':[round(tp[0],1),round(tp[1],1)],'far':False}
 import os
 SH=(895.0,330.0)
-len_h=181.0; len_f=189.0; len_p=84.0
+len_h=181.0; len_f=189.0; import sys
+len_p=float(sys.argv[1]) if len(sys.argv)>1 else 84.0
 h,pv,tp=tube(len_h,11,17,14); put(20,'front_near_humerus',h,pv,tp,SH)
 Pb=(815.0,495.0); f,pv,tp=tube(len_f,9,13,12); put(21,'front_near_radius',f,pv,tp,Pb)
-Wr=(915.0,655.0); p,pv,tp=tube(len_p,11,12,17,taper_to=15); put(22,'front_near_paw',p,pv,tp,Wr)
+Wr=(915.0,655.0); k=len_p/84.0
+p,pv,tp=tube(len_p,11*(0.5+0.5*k),12*(0.6+0.4*k),17*(0.6+0.4*k),taper_to=15*(0.55+0.45*k)); put(22,'front_near_paw',p,pv,tp,Wr)
 # drop the near-front toes bone
 for k in ('28',):
     if k in rig: 
